@@ -1,16 +1,29 @@
-## Hi there 👋
+# 👋 Hi, I'm Nabeela Akhtar
 
-<!--
-**NabeelaNaqvi/NabeelaNaqvi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔬 Researcher | Environmental Toxicology | Zoology | Public Health
+🏛️ Department of Botany, University of Sargodha, Pakistan
+📍 Pakistan
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📄 Latest Publication
+
+### Heavy Metal Exposure and Cancer Risk: A Zoological Perspective on Human Health Implications
+📰 **Journal:** Dialogue Social Science Review (DSSR)
+📅 **Published:** Vol. 2, No. 3 — November 2024
+🔑 **Keywords:** Heavy metals, carcinogenesis, oxidative stress, DNA damage, bioaccumulation
+
+👉 [View Full Paper & Repository](https://github.com/NabeelaNaqvi/research-publication)
+
+---
+
+## 🔬 Research Interests
+- Heavy metal toxicity in humans and wildlife
+- Environmental pollution and cancer risk
+- Bioaccumulation in food chains
+- Phytoremediation strategies
+
+---
+
+## 📫 Contact
+Feel free to reach out for research collaborations!
